@@ -1,0 +1,2 @@
+n_known_5yr,observed_event_rate,mean_predicted_event_risk,calibration_in_large_pred_minus_obs,brier_score,expected_calibration_error_decile_weighted,n_bins
+105965,0.10104279715000236,0.07164475884244353,-0.029398038307558827,0.05353365395596703,0.029398038307558813,10

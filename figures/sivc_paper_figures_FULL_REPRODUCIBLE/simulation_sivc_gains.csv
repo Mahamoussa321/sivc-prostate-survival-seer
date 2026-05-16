@@ -1,0 +1,21 @@
+scenario,scenario_label,n_total,comparison,auc_gain,cindex_gain,color
+complex_nonlinear,Complex nonlinear,1000,Neural SIVC - Cox PH ridge,0.1511255843389553,0.14676462450592875,#4C78A8
+complex_nonlinear,Complex nonlinear,1000,Neural SIVC - Linear discrete-time hazard,0.1459745723669169,0.14275948616600787,#F58518
+complex_nonlinear,Complex nonlinear,1500,Neural SIVC - Cox PH ridge,0.15130631880423562,0.1355942824611115,#4C78A8
+complex_nonlinear,Complex nonlinear,1500,Neural SIVC - Linear discrete-time hazard,0.152589116921251,0.13572112764713207,#F58518
+complex_nonlinear,Complex nonlinear,2000,Neural SIVC - Cox PH ridge,0.18104749059329894,0.18027050181907256,#4C78A8
+complex_nonlinear,Complex nonlinear,2000,Neural SIVC - Linear discrete-time hazard,0.18454045680385178,0.18320649662765243,#F58518
+complex_nonlinear,Complex nonlinear,3000,Neural SIVC - Cox PH ridge,0.14397195506073368,0.1336150257493629,#4C78A8
+complex_nonlinear,Complex nonlinear,3000,Neural SIVC - Linear discrete-time hazard,0.15243717488296227,0.13834529169859344,#F58518
+complex_nonlinear,Complex nonlinear,4000,Neural SIVC - Cox PH ridge,0.1983287991636834,0.1900243903938017,#4C78A8
+complex_nonlinear,Complex nonlinear,4000,Neural SIVC - Linear discrete-time hazard,0.1983294883817346,0.18990710474735328,#F58518
+near_linear,Near-linear,1000,Neural SIVC - Cox PH ridge,-0.008609051261588618,-0.011050000000000004,#4C78A8
+near_linear,Near-linear,1000,Neural SIVC - Linear discrete-time hazard,0.004179014531290992,-0.000300000000000078,#F58518
+near_linear,Near-linear,1500,Neural SIVC - Cox PH ridge,-0.021585946925638977,-0.02042636363636363,#4C78A8
+near_linear,Near-linear,1500,Neural SIVC - Linear discrete-time hazard,-0.003913756408489788,0.0003890909090908945,#F58518
+near_linear,Near-linear,2000,Neural SIVC - Cox PH ridge,-0.01533199686557718,-0.020423830474872395,#4C78A8
+near_linear,Near-linear,2000,Neural SIVC - Linear discrete-time hazard,-0.01198812691201312,-0.019713814236737792,#F58518
+near_linear,Near-linear,3000,Neural SIVC - Cox PH ridge,-0.026919459496318132,-0.02697761873850346,#4C78A8
+near_linear,Near-linear,3000,Neural SIVC - Linear discrete-time hazard,-0.010407282993342704,-0.010581663495085714,#F58518
+near_linear,Near-linear,4000,Neural SIVC - Cox PH ridge,-0.007253386477163337,-0.006952547951023069,#4C78A8
+near_linear,Near-linear,4000,Neural SIVC - Linear discrete-time hazard,-0.0038561554066890436,-0.006096468331405869,#F58518

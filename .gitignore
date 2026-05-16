@@ -1,0 +1,78 @@
+﻿# =========================
+# Raw/private/large data
+# =========================
+data/raw/*
+!data/raw/README.md
+!data/raw/seer_prostate/
+data/raw/seer_prostate/*
+!data/raw/seer_prostate/README.md
+
+data/processed/
+
+# =========================
+# Analysis outputs and logs
+# =========================
+outputs/
+logs/
+*.log
+
+# Keep only final selected manuscript figures
+figures/*
+!figures/sivc_paper_figures_FULL_REPRODUCIBLE/
+!figures/sivc_paper_figures_FULL_REPRODUCIBLE/**
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# =========================
+# Python environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Model/checkpoint/large binary files
+# =========================
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+*.h5
+*.hdf5
+
+# =========================
+# Backup/temporary files
+# =========================
+*backup*.py
+*.bak
+*.backup
+*.tmp
+*.temp
+~$*
+
+# =========================
+# Compressed files
+# =========================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# =========================
+# OS/editor files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

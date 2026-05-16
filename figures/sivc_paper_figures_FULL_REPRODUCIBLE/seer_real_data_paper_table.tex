@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Repeated-split SEER 5-year prostate-cancer-specific survival performance.}
+\label{tab:seer_repeated_performance}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Model & N & Repeats & AUC_mean & AUC_SD & AUC_CI_low & AUC_CI_high & C_index_mean & C_index_SD & C_index_CI_low & C_index_CI_high \\
+\midrule
+Cox PH ridge & 771568 & 20 & 0.920200 & 0.001500 & 0.919500 & 0.920900 & 0.888700 & 0.001600 & 0.888100 & 0.889400 \\
+Linear discrete-time hazard & 771568 & 20 & 0.918600 & 0.001600 & 0.917900 & 0.919300 & 0.889600 & 0.001900 & 0.888800 & 0.890400 \\
+Neural SIVC hazard & 771568 & 20 & 0.928300 & 0.001900 & 0.927400 & 0.929100 & 0.905500 & 0.002100 & 0.904600 & 0.906400 \\
+\bottomrule
+\end{tabular}
+\end{table}
